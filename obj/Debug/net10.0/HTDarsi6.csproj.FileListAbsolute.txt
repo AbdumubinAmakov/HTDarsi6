@@ -1,0 +1,14 @@
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\bin\Debug\net10.0\HTDarsi6.exe
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\bin\Debug\net10.0\HTDarsi6.deps.json
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\bin\Debug\net10.0\HTDarsi6.runtimeconfig.json
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\bin\Debug\net10.0\HTDarsi6.dll
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\bin\Debug\net10.0\HTDarsi6.pdb
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\HTDarsi6.GeneratedMSBuildEditorConfig.editorconfig
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\HTDarsi6.AssemblyInfoInputs.cache
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\HTDarsi6.AssemblyInfo.cs
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\HTDarsi6.csproj.CoreCompileInputs.cache
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\HTDarsi6.dll
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\refint\HTDarsi6.dll
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\HTDarsi6.pdb
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\HTDarsi6.genruntimeconfig.cache
+D:\2025-2026\Softclub\KursiCsharp\1-ум МОҲ\Home Task\Haftai2OOP\HTDarsi6\obj\Debug\net10.0\ref\HTDarsi6.dll
